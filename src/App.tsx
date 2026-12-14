@@ -7,7 +7,7 @@ import Projects from "./routes/Projects";
 
 function App() {
   return (
-    <BrowserRouter basename={"/Portfolio/"}>
+    <BrowserRouter basename={"/portfolio/"}>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/projects" element={<Projects />} />
