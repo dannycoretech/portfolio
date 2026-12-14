@@ -3,9 +3,9 @@
 ### Full-Stack Developer | Open Source Enthusiast | Tech Blogger
 
 <p align="left">
-  <a href="https://dangnguyen1912.github.io/Portfolio/" target="_blank">🌐 Live Portfolio</a> •
+  <a href="https://dannycoretech.github.io/portfolio/" target="_blank">🌐 Live Portfolio</a> •
   <a href="https://www.linkedin.com/in/dang-nguyen-586528349/" target="_blank">💼 LinkedIn</a> •
-  <a href="mailto:huhuyjuhu1@gmail.com">📧 Email</a> •
+  <a href="mailto:danny.core.tech@gmail.com">📧 Email</a> •
 </p>
 
 ---
