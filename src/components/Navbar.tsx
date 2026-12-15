@@ -1,8 +1,4 @@
-import Tippy from "@tippyjs/react";
 import { Link, useLocation } from "react-router-dom";
-import "tippy.js/animations/scale-subtle.css";
-import "tippy.js/dist/tippy.css";
-import "tippy.js/themes/light.css";
 
 function Navbar() {
   const routes = [
@@ -15,16 +11,20 @@ function Navbar() {
   const location = useLocation().pathname;
 
   return (
-    <div className="fixed bottom-6 w-screen flex justify-center items-end">
-      <Tippy
-        content="hint: arrow keys or scroll wheel to navigate"
-        touch={false}
-        trigger="mouseenter"
-        delay={0}
-        theme="material"
-        animation="scale-subtle"
-      >
-        <nav className="flex max-w-full gap-1 sm:gap-4">
+    <>
+      <div className="sm:h-0 h-24"></div>
+      <div className="fixed inset-x-0 bottom-0 z-50 flex w-full items-end justify-center bg-linear-to-t from-gray-900 via-gray-900 to-transparent h-30 pb-6 pt-6">
+        <nav
+          className="group relative flex max-w-full gap-1 sm:gap-4"
+          aria-describedby="nav-hint"
+        >
+          <span
+            id="nav-hint"
+            role="tooltip"
+            className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-2 w-max max-w-[calc(100vw-2rem)] -translate-x-1/2 rounded px-3 py-1 text-center text-sm opacity-0 transition-opacity group-hover:opacity-100 group-focus-within:opacity-100"
+          >
+            Hint: arrow keys or scroll wheel to navigate
+          </span>
           {routes.map((e) => {
             var extraClass = "mt-2 hover:-translate-y-[2px] ";
             const index = routes.indexOf(e);
@@ -46,8 +46,8 @@ function Navbar() {
             );
           })}
         </nav>
-      </Tippy>
-    </div>
+      </div>
+    </>
   );
 }
 
