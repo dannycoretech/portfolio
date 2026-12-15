@@ -7,7 +7,7 @@ function About() {
   });
 
   return (
-    <div className="h-svh pt-16 px-4 sm:px-16 lg:px-64">
+    <div className="min-h-svh pt-16 px-4 sm:px-16 lg:px-64">
       <p className="text-7xl mb-4 fade-in">
         <strong>Dang Nguyen</strong>
       </p>
